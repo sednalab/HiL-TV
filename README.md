@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Origin:** forked from [delaramGh/active-learning-app](https://github.com/delaramGh/active-learning-app) on December 28, 2026, at 18:47:33 EST (23:47:33 UTC), at commit [`899f935`](https://github.com/delaramGh/active-learning-app/commit/899f9353e965).
+>
+> **Paper:** Delaram Ghobari, Mohammad Hossein Amini, Dai Quoc Tran, Seunghee Park, Shiva Nejati, Mehrdad Sabetzadeh. "Test Input Validation for Vision-Based DL Systems: An Active Learning Approach". IEEE/ACM International Conference on Software Engineering, Software Engineering in Practice Track (ICSE-SEIP 2025): 630–640. The app described below (AILA) implements the HiL-TV approach of this paper.
+
 # Active Image Labeling App (AILA)
 
 This repository contains the code for the Active Image Labeling App (AILA), a tool designed for a specialized labeling task. This task requires the annotator to compare an original image with its altered version.  The "Active" term reflects the active-learning backend that the application has. It reduces the human effort in labeling by using an ML-model to automatically label some of the data based on what the ML-model is learning from the human annotator.
