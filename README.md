@@ -1,5 +1,5 @@
 > [!NOTE]
-> **Origin:** forked from [delaramGh/active-learning-app](https://github.com/delaramGh/active-learning-app) on December 28, 2026, at 18:47:33 EST (23:47:33 UTC), at commit [`899f935`](https://github.com/delaramGh/active-learning-app/commit/899f9353e965).
+> **Origin:** forked from the first author's repository, [delaramGh/active-learning-app](https://github.com/delaramGh/active-learning-app), on December 28, 2026.
 >
 > **Paper:** Delaram Ghobari, Mohammad Hossein Amini, Dai Quoc Tran, Seunghee Park, Shiva Nejati, Mehrdad Sabetzadeh. "Test Input Validation for Vision-Based DL Systems: An Active Learning Approach". IEEE/ACM International Conference on Software Engineering, Software Engineering in Practice Track (ICSE-SEIP 2025): 630–640. The app described below (AILA) implements the HiL-TV approach of this paper.
 >
